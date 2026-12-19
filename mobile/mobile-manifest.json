@@ -1,11 +1,16 @@
 {
   "product": "HODI PASS",
-  "versionCode": 135,
-  "versionName": "0.9.106",
-  "downloadUrl": "https://raw.githubusercontent.com/yudampapa-lab/hopass-releases/main/mobile/HODI-PASS-0.9.106.apk",
-  "sha256": "00fa7ff82eec78a61b887e1f8046a26a04ad93728fcae2687e2cee1edfca6627",
-  "notes": "문 열기와 CCTV 재연결을 개선했습니다. 차량을 다시 조회할 때 할인 내역이 섞이는 문제를 수정하고, 사원번호 중복 등록을 방지했습니다. 작은 화면에서도 버튼과 입력란을 보기 쉽게 다듬었습니다.",
+  "versionCode": 136,
+  "versionName": "0.9.107",
+  "downloadUrl": "https://raw.githubusercontent.com/yudampapa-lab/hopass-releases/main/mobile/HODI-PASS-0.9.107.apk",
+  "sha256": "7394012b6f9f50aa4b3e68a5121cd4a37f27052830130a9f72cf38cd1e2997e2",
+  "notes": "하단 탭 아이콘과 글자 사이가 넓어지는 문제를 수정했습니다. 두 요소를 중앙에 맞추고 기존 버튼 크기를 유지했습니다.",
   "history": [
+    {
+      "date": "2026-12-19",
+      "version": "0.9.107",
+      "notes": "하단 탭 아이콘과 글자 사이가 넓어지는 문제를 수정했습니다. 두 요소를 중앙에 맞추고 기존 버튼 크기를 유지했습니다."
+    },
     {
       "date": "2026-12-19",
       "version": "0.9.106",
