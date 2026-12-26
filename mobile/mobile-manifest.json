@@ -1,11 +1,16 @@
 {
   "product": "HODI PASS",
-  "versionCode": 136,
-  "versionName": "0.9.107",
-  "downloadUrl": "https://raw.githubusercontent.com/yudampapa-lab/hopass-releases/main/mobile/HODI-PASS-0.9.107.apk",
-  "sha256": "7394012b6f9f50aa4b3e68a5121cd4a37f27052830130a9f72cf38cd1e2997e2",
-  "notes": "하단 탭 아이콘과 글자 사이가 넓어지는 문제를 수정했습니다. 두 요소를 중앙에 맞추고 기존 버튼 크기를 유지했습니다.",
+  "versionCode": 137,
+  "versionName": "0.9.108",
+  "downloadUrl": "https://raw.githubusercontent.com/yudampapa-lab/hopass-releases/main/mobile/HODI-PASS-0.9.108.apk",
+  "sha256": "593f78364978f7a0c1b25621fc3a74aad9215778eae91ab3ea972d3777d0f812",
+  "notes": "차량 탭에 현재 주차 대수, 잔여 주차 면수와 집계 시각을 표시합니다. 입차 사진과 인식 번호가 다른 것으로 확인된 차량은 방문차량 조회에서 제외합니다.",
   "history": [
+    {
+      "date": "2026-12-27",
+      "version": "0.9.108",
+      "notes": "차량 탭에 현재 주차 대수, 잔여 주차 면수와 집계 시각을 표시합니다. 입차 사진과 인식 번호가 다른 것으로 확인된 차량은 방문차량 조회에서 제외합니다."
+    },
     {
       "date": "2026-12-19",
       "version": "0.9.107",
