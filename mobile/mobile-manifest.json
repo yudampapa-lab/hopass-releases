@@ -1,11 +1,16 @@
 {
   "product": "HODI PASS",
-  "versionCode": 137,
-  "versionName": "0.9.108",
-  "downloadUrl": "https://raw.githubusercontent.com/yudampapa-lab/hopass-releases/main/mobile/HODI-PASS-0.9.108.apk",
-  "sha256": "593f78364978f7a0c1b25621fc3a74aad9215778eae91ab3ea972d3777d0f812",
-  "notes": "차량 탭에 현재 주차 대수, 잔여 주차 면수와 집계 시각을 표시합니다. 입차 사진과 인식 번호가 다른 것으로 확인된 차량은 방문차량 조회에서 제외합니다.",
+  "versionCode": 138,
+  "versionName": "0.9.109",
+  "downloadUrl": "https://raw.githubusercontent.com/yudampapa-lab/hopass-releases/main/mobile/HODI-PASS-0.9.109.apk",
+  "sha256": "9ab82d71c542231bcab8276cf4b1f953980648be09c503df6098e54c4396e04a",
+  "notes": "차량 탭에서 건물 전체 주차 현황과 총 주차면을 확인할 수 있습니다. 주차 통계에 월별 만차 일수, 누적 시간, 일별 최대 대수와 시간대별 그래프를 추가했습니다.",
   "history": [
+    {
+      "date": "2026-12-27",
+      "version": "0.9.109",
+      "notes": "차량 탭에서 건물 전체 주차 현황과 총 주차면을 확인할 수 있습니다. 주차 통계에 월별 만차 일수, 누적 시간, 일별 최대 대수와 시간대별 그래프를 추가했습니다."
+    },
     {
       "date": "2026-12-27",
       "version": "0.9.108",
